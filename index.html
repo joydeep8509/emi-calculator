@@ -3,10 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EMI-Calculator</title>
+    <title>Loan EMI Calculator</title>
   </head>
-  <body>
-    <div id="root"></div>
+  <body style="margin: 0; background: #17B182;">
+    <loan-emi-calculator
+      loan-type="home"
+      currency="INR"
+      locale="en-IN"
+      default-amount="100000"
+      default-rate="5"
+      default-tenure="1"
+      tenure-unit="years"
+    ></loan-emi-calculator>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
